@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CpLdPAIAD8uE0BiYhmWqNj1j4kBdUrh3sqctg6YSa+zgr4H+sDJarFsr4aCp88o/O3vn1+3kQxoG9hFxVXT21g==",
+  "success": true,
+  "projectFilePath": "/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/CalculadoraFrete.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/atthew-dev/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/8.0.22/microsoft.netcore.app.runtime.linux-x64.8.0.22.nupkg.sha512",
+    "/home/atthew-dev/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/8.0.22/microsoft.aspnetcore.app.runtime.linux-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

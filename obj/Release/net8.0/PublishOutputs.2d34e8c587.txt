@@ -1,0 +1,3 @@
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/publish/CalculadoraFrete.Infrastructure.dll
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/publish/CalculadoraFrete.Infrastructure.deps.json
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/publish/CalculadoraFrete.Infrastructure.pdb

@@ -1,0 +1,12 @@
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.deps.json
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.dll
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/bin/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.pdb
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.AssemblyInfoInputs.cache
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.AssemblyInfo.cs
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.csproj.CoreCompileInputs.cache
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.sourcelink.json
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.dll
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/refint/CalculadoraFrete.Infrastructure.dll
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/CalculadoraFrete.Infrastructure.pdb
+/home/atthew-dev/Documentos/mfdev/CalculadoraFreteExpert/CalculadoraFrete.Infrastructure/obj/Release/net8.0/linux-x64/ref/CalculadoraFrete.Infrastructure.dll
